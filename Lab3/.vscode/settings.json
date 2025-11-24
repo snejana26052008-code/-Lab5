@@ -1,0 +1,15 @@
+{
+    "cmake.configureOnOpen": false,
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "testMate.cpp.test.advancedExecutables": [
+        {
+            "pattern": "build/unit_tests",
+            "cwd": "${workspaceFolder}"
+        }
+    ],
+    "testMate.cpp.test.executableVisibility": "on",
+    "files.associations": {
+        "*.cpp": "cpp",
+        "*.hpp": "cpp"
+    }
+}

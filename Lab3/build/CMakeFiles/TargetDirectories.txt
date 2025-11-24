@@ -1,0 +1,6 @@
+/Users/snezana/Desktop/Lab3/build/CMakeFiles/main.dir
+/Users/snezana/Desktop/Lab3/build/CMakeFiles/MainLib.dir
+/Users/snezana/Desktop/Lab3/build/CMakeFiles/unit_tests.dir
+/Users/snezana/Desktop/Lab3/build/CMakeFiles/test.dir
+/Users/snezana/Desktop/Lab3/build/CMakeFiles/edit_cache.dir
+/Users/snezana/Desktop/Lab3/build/CMakeFiles/rebuild_cache.dir

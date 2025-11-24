@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "full-build",
+            "type": "shell",
+            "command": "rm -rf build && mkdir build && cmake -B build && cmake --build build",
+            "group": "build",
+            "detail": "Повна збірка проекту"
+        },
+        {
+            "label": "run-tests",
+            "type": "shell",
+            "command": "./build/unit_tests",
+            "group": "test",
+            "detail": "Запуск тестів"
+        },
+        {
+            "label": "run-main",
+            "type": "shell",
+            "command": "./build/main",
+            "group": "test",
+            "detail": "Запуск програми"
+        }
+    ]
+}

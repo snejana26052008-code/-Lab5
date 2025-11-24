@@ -1,0 +1,2 @@
+/usr/bin/ar qc libMainLib.a CMakeFiles/MainLib.dir/src/main.cpp.o
+/usr/bin/ranlib libMainLib.a

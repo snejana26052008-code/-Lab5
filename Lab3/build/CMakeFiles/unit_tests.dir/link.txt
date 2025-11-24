@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/unit_tests.dir/test/test_main.cpp.o -o unit_tests  libMainLib.a /opt/homebrew/lib/libgtest_main.a /opt/homebrew/lib/libgtest.a
